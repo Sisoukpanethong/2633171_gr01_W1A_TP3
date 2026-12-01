@@ -78,8 +78,8 @@ nav a:hover {
     justify-self: center;
     text-align: center;
     border-radius: 100px;
-    animation: pulse-glow 2.5s infinite; /* Applique l'animation de pulsation et de lueur au bouton */
-    animation-delay: 0.4s; /* Délai avant le début de l'animation */
+    animation: pulse-glow 2.5s infinite;  /* Applique l'animation de pulsation et de lueur au bouton */
+    animation-delay: 0.4s;  /* Délai avant le début de l'animation */
 }
 
 .container-bouton:hover {
@@ -101,8 +101,8 @@ a {
 }
 
 .text-glitch:hover {
-    animation: glitch-effect 0.3s; /* Applique l'animation d'effet de glitch au survol */
-    animation-delay: 200ms; /* Délai avant le début de l'animation */
+    animation: glitch-effect 0.3s;  /* Applique l'animation d'effet de glitch au survol */
+    animation-delay: 200ms;  /* Délai avant le début de l'animation */
 }
 
 .container-inspiration {
@@ -153,6 +153,12 @@ h1 {
     font-size: 40px;
     color: #00ff00;
     text-decoration: underline;
+}
+
+.container-apropos {
+    text-align: center;
+    padding: 20px;   
+    text-decoration: none;
 }
 
 
