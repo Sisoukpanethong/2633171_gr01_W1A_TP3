@@ -1,3 +1,10 @@
+
+
+/* ================================ 
+   Sites générales, Header et Nav  
+=================================== */
+
+
 body {
     background-color: rgb(49, 46, 46);
 }
@@ -6,14 +13,33 @@ body {
     background-color: #0a0a0a;
     color: #0a0a0a;
     height: 900px;
-    width: 900px;
+    width: 1200px;
     margin: 0 auto;
     justify-content: center;
-    
+    border-radius: 10px;
+}
+
+.site-4776453641 {
+    background-color: black;
+    color: white;
+    height: 1091px;
+    width: 1009px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.site-inspiration {
+    background-color: #0a0a0a;
+    color: #0a0a0a;
+    height: 1200px;
+    width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+    border-radius: 10px;
 }
 
 header {
-    height: 60px;
+    height: 75px;
     background-color: #111111;
     color: #dcdcdc;
     text-align: center;
@@ -27,7 +53,7 @@ nav {
 
 nav a {
     color: #00cc00;
-    margin-top: 8px;
+    margin-top: 18px;
     text-decoration: none;
     font-size: 34px;
 }
@@ -37,13 +63,11 @@ nav a:hover {
     color: #00ff00;
 }
 
-.site-4776453641 {
-    background-color: black;
-    color: white;
-    height: 1091px;
-    width: 1009px;
-    margin: 0 auto;
-}
+
+/* ============================= 
+    Bouton, texte et images  
+============================= */
+
 
 .container-bouton {
     height: 50px;
@@ -54,7 +78,8 @@ nav a:hover {
     justify-self: center;
     text-align: center;
     border-radius: 100px;
-    animation: pulse-glow 2.5s infinite;
+    animation: pulse-glow 2.5s infinite; /* Applique l'animation de pulsation et de lueur au bouton */
+    animation-delay: 0.4s; /* Délai avant le début de l'animation */
 }
 
 .container-bouton:hover {
@@ -67,19 +92,76 @@ a {
     text-decoration: none;
 }
 
-h1 {
-    font-size: 40px;
-    text-align: center;
+.text-glitch {
+    width: 700px;
+    font-size: 50px;
+    margin: 0 auto;
     margin-top: 150px;
     color: #00b300;
 }
 
-h1:hover {
-    animation: glitch-effect 0.3s;
-    animation-delay: 200ms;
+.text-glitch:hover {
+    animation: glitch-effect 0.3s; /* Applique l'animation d'effet de glitch au survol */
+    animation-delay: 200ms; /* Délai avant le début de l'animation */
+}
+
+.container-inspiration {
+    text-align: center;
+    padding: 20px;   
+    text-decoration: none;
+}
+
+.text-general {
+    font-size: 40px;
+    color: #00b300;
+}
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: #00b300;
+    margin-top: 25px;
+}
+
+.container-lien-inspiration {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.container-lien-cicada,
+.container-lien-wifies {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; /* Ajoute un espace propre entre le lien et l'image */
+}
+
+.image-wifies {
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+}
+
+.lien-inspiration {
+    font-size: 40px;
+    color: #00b300;
+    text-decoration: none;
+}
+
+.lien-inspiration:hover {
+    font-size: 40px;
+    color: #00ff00;
+    text-decoration: underline;
 }
 
 
+/* ============ 
+   Animations  
+=============== */
+
+
+/* Animation pour le bouton "Commencer" */
 @keyframes pulse-glow {
     0% {
         box-shadow: 0 0 0 0 rgba(0, 255, 102, 0.4);
@@ -90,6 +172,8 @@ h1:hover {
     }
 }
 
+
+/* Animation d'effet de glitch pour le texte "Escape Room : Stéganographie et cryptographie" */
 @keyframes glitch-effect {
     0% {
         rotate: 0deg;
@@ -112,7 +196,7 @@ h1:hover {
         opacity: 0.1;
         transform: translate(35px, -30px);
     } 37% {
-        rotate: 5deg;
+        rotate: 90deg;
         opacity: 0.6;
         transform: translate(-60px, -15px);
     } 45% {
@@ -136,7 +220,7 @@ h1:hover {
         opacity: 1;
         transform: translate(55px, 20px);
     } 82% {
-        rotate: 2deg;
+        rotate: 90deg;
         opacity: 0.2;
         transform: translate(-15px, -60px);
     } 90% {
