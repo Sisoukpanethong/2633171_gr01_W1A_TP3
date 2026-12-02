@@ -10,29 +10,70 @@
 
 <body>
 
+
+    <!-- début du site global -->
     <div class="site-global">
 
-
+        <!-- début du Header -->
         <header>
+
+            <!-- début du nav -->
             <nav>
                 <a href="index.html">Accueil</a>
                 <a href="apropos.html">À propos</a>
                 <a href="inspiration.html">Inspiration</a>
+                <a href="page2.html">page2</a>
             </nav>
+            <!-- fin du nav -->
+
         </header>
-
-        <a href="page2.html">page2</a>
-
-        <formulaire>
+        <!-- fin du Header -->
 
 
+        <!-- Début du formulaire -->
+        <form onsubmit=" verificationReponse(); return false;"><!-- Appelle la fonction verificationReponse() lorsque le formulaire est soumis -->
 
+            <br><br><br><br><br><br>
+            <label>Sh yéwvuzl lza 1uzhupaf.</label>
+            <br><br><br><br><br><br>
+            <input type="text" name="reponse">
+            <button type="submit">Valider</button>
 
-        </formulaire>
-
+        </form>
+        <!-- Fin du formulaire -->
 
 
     </div>
+    <!-- fin du site global -->
+
+
+    <!-- Début du script JavaScript -->
+    <script>
+        function verificationReponse() {
+            reponse_formulaire = document.querySelector('[name="reponse"]').value;
+            reponse1 = "1nsanity";  // Première réponse correcte
+            reponse2 = "crossroads";  // Deuxième réponse correcte
+
+            if (reponse_formulaire.length === 0) {
+                //Si la réponse est vide
+                alert("Vous devez entrer une réponse pour continuer...");
+                return false;
+            }
+
+            if (reponse_formulaire === reponse1) {
+                //Si la première réponse est entree correctement
+                window.location.replace("page2.html"); // Redirige vers une autre page
+            } else if (reponse_formulaire === reponse2) {
+                //Si la deuxième réponse est entrée correctement
+                window.location.replace("crossroads.html"); // Redirige vers une autre page
+            } else {
+                //Si la réponse est incorrecte
+                alert("Mauvaise réponse, essayez encore...");
+                return false;
+            }
+        }
+    </script>
+    <!-- Fin du script JavaScript -->
 
 
 </body>
