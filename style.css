@@ -105,7 +105,8 @@ a {
     animation-delay: 200ms;  /* Délai avant le début de l'animation */
 }
 
-.container-inspiration {
+.container-text-general {
+    justify-self: center;
     text-align: center;
     padding: 20px;   
     text-decoration: none;
@@ -153,12 +154,6 @@ h1 {
     font-size: 40px;
     color: #00ff00;
     text-decoration: underline;
-}
-
-.container-apropos {
-    text-align: center;
-    padding: 20px;   
-    text-decoration: none;
 }
 
 form {

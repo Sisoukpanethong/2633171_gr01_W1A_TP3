@@ -10,23 +10,59 @@
 
 <body>
 
+
+    <!-- début du site global -->
     <div class="site-global">
 
 
+        <!-- début du Header -->
         <header>
+
+            <!-- début du nav -->
             <nav>
-                <a href="index.html">Accueil</a>
-                <a href="apropos.html">À propos</a>
-                <a href="inspiration.html">Inspiration</a>
+                <a href="index.html">Accueil</a>  <!-- lien pour la page d'accueil -->
+                <a href="apropos.html">À propos</a>  <!-- lien pour la page à propos -->
+                <a href="inspiration.html">Inspiration</a>  <!-- lien pour la page d'inspiration -->
             </nav>
+            <!-- fin du nav -->
+             
         </header>
+        <!-- fin du Header -->
 
 
-        <a href="page3.html">page3</a>
+        <!-- Début du formulaire -->
+        <form onsubmit=" verificationReponse(); return false;">
+            <!-- Appelle la fonction verificationReponse() lorsque le formulaire est soumis -->
 
+            <br><br><br><br><br><br>
+            <label>Sh wyltply slaayl kl johxbl tva mvytl sh yéwvuzl.</label>
+            <br><br><br><br><br><br>
+            <input type="text" name="reponse">
+            <button type="submit">Valider</button>
+
+        </form>
+        <!-- Fin du formulaire -->
 
 
     </div>
+    <!-- fin du site global -->
+
+
+    <!-- Début du script JavaScript -->
+    <script>
+        function verificationReponse() {
+            reponse_formulaire = document.querySelector('[name="reponse"]').value;
+            reponse1 = "Swskjtmsy";  // Première réponse correcte
+
+            if (reponse_formulaire.length === 0) {
+            } if (reponse_formulaire === reponse1) {
+                //Si la première réponse est entree correctement
+                window.location.replace("page3.html"); // Redirige vers une autre page
+            } else { }
+        }
+    </script>
+    <!-- Fin du script JavaScript -->
+
 
 
 </body>
