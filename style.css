@@ -106,10 +106,23 @@ a {
 }
 
 .container-text-general {
+    align-self: center;
     justify-self: center;
     text-align: center;
     padding: 20px;   
-    text-decoration: none;
+}
+
+.container-text-general-milieu {
+    justify-self: center;
+    text-align: center;
+    padding: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 130px;
+    border: 2px solid #00b300;
+    border-radius: 5px;
+    background-color: #111111;
+    color: #00b300;
 }
 
 .text-general {
