@@ -11,26 +11,28 @@
 <body>
 
 
+    <!-- début du Header -->
+    <header>
+
+        <!-- début du nav -->
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="inspiration.html">Inspiration</a>
+        </nav>
+        <!-- fin du nav -->
+
+    </header>
+    <!-- fin du Header -->
+
+
     <!-- début du site global -->
     <div class="site-global">
 
-        <!-- début du Header -->
-        <header>
-
-            <!-- début du nav -->
-            <nav>
-                <a href="index.html">Accueil</a>
-                <a href="apropos.html">À propos</a>
-                <a href="inspiration.html">Inspiration</a>
-            </nav>
-            <!-- fin du nav -->
-
-        </header>
-        <!-- fin du Header -->
-
-
+        
         <!-- Début du formulaire -->
-        <form onsubmit=" verificationReponse(); return false;"><!-- Appelle la fonction verificationReponse() lorsque le formulaire est soumis -->
+        <form onsubmit=" verificationReponse(); return false;">
+            <!-- Appelle la fonction verificationReponse() lorsque le formulaire est soumis -->
 
             <br><br><br><br><br><br>
             <label>Sh yéwvuzl lza 1uzhupaf.</label>
@@ -58,7 +60,7 @@
                 window.location.replace("page2.html"); // Redirige vers une autre page
             } else if (reponse_formulaire === reponse2) {  //Si la deuxième réponse est entrée correctement               
                 window.location.replace("crossroads.html"); // Redirige vers une autre page
-            } else {}
+            } else { }
         }
     </script>
     <!-- Fin du script JavaScript -->

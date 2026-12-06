@@ -10,22 +10,23 @@ body {
 }
 
 .site-global {
+    background-size: cover;
+    padding-top: 100px;
     background-color: #0a0a0a;
     color: #0a0a0a;
     height: 900px;
     width: 1200px;
     margin: 0 auto;
     justify-content: center;
-    border-radius: 10px;
 }
 
-.site_general {
+.site-general {
     background-color: black;
+    padding-top: 5px;
     color: white;
     height: 1091px;
     width: 1009px;
     margin: 0 auto;
-    border-radius: 10px;
 }
 
 .site-inspiration {
@@ -35,11 +36,22 @@ body {
     width: 1200px;
     margin: 0 auto;
     justify-content: center;
-    border-radius: 10px;
 }
 
 header {
-    height: 75px;
+    margin: 0 auto;
+    width: 1200px;
+    height: 50px;
+    background-color: #111111;
+    color: #dcdcdc;
+    text-align: center;
+}
+
+
+.header1 {
+    margin: 0 auto;
+    width: 1009px;
+    height: 50px;
     background-color: #111111;
     color: #dcdcdc;
     text-align: center;
@@ -47,15 +59,14 @@ header {
 
 nav {
     justify-content: space-around;
-    font-size: 20px;
     display: flex;
 }
 
 nav a {
     color: #00cc00;
-    margin-top: 18px;
+    margin-top: 13px;
     text-decoration: none;
-    font-size: 34px;
+    font-size: 25px;
 }
 
 nav a:hover {
@@ -70,10 +81,9 @@ nav a:hover {
 
 
 .container-bouton {
-    height: 50px;
-    width: 220px;
+    margin-top: 50px;
+    height: 50px;    width: 220px;
     padding: 10px;
-    margin-top: 400px;
     background-color: #00c500;
     justify-self: center;
     text-align: center;
@@ -93,16 +103,18 @@ a {
 }
 
 .text-glitch {
+    text-shadow: 2px 2px 2px black, -2px -2px 2px black;
     width: 700px;
-    font-size: 50px;
+    font-size: 80px;
     margin: 0 auto;
     margin-top: 150px;
-    color: #00b300;
+    color: #05fd05;
+    animation: glitch-effect 0.1s delay 200ms infinite ;  /* Applique l'animation d'effet de glitch au survol */
+    animation-delay: 200ms;  /* Délai avant le début de l'animation */
 }
 
 .text-glitch:hover {
-    animation: glitch-effect 0.3s;  /* Applique l'animation d'effet de glitch au survol */
-    animation-delay: 200ms;  /* Délai avant le début de l'animation */
+
 }
 
 .container-text-general {
@@ -130,12 +142,11 @@ a {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    justify-content: center;
     padding: 20px;
     margin-left: 10px;
     margin-right: 10px;
     margin-top: 10px;
-    gap: 10px;
+    gap: 30px;
 }
 
 .container-drive {
@@ -152,13 +163,27 @@ a {
 .text-general {
     font-size: 40px;
     color: #00b300;
+        text-shadow: 2px 2px 2px black, -2px -2px 2px black;
 }
 
 h1 {
-    font-size: 50px;
+    font-size: 80px;
     text-align: center;
     color: #00b300;
     margin-top: 25px;
+}
+
+h2 {
+    text-shadow: 2px 2px 2px black, -2px -2px 2px black;
+    font-size: 50px;
+    text-align: center;
+    color: #04f004;
+    margin-top: 25px;
+}
+
+h2:hover {
+    animation: glitch-effect 0.3s;  /* Applique l'animation d'effet de glitch au survol */
+    animation-delay: 200ms;  /* Délai avant le début de l'animation */
 }
 
 .container-lien-inspiration {
@@ -248,7 +273,6 @@ button {
 /* Animation d'effet de glitch pour le texte "Escape Room : Stéganographie et cryptographie" */
 @keyframes glitch-effect {
     0% {
-        rotate: 0deg;
         opacity: 1;
         transform: translate(0px, 0px);
     } 7% {
@@ -256,55 +280,42 @@ button {
         opacity: 0.3;
         transform: translate(-35px, 25px);
     } 15% {
-        rotate: 180deg;
         opacity: 0.8;
         transform: translate(50px, -40px);
     } 23% {
-        rotate: 1deg;
         opacity: 0.3;
         transform: translate(-20px, 45px);
     } 30% {
-        rotate: 4deg;
         opacity: 0.1;
         transform: translate(35px, -30px);
     } 37% {
-        rotate: 90deg;
         opacity: 0.6;
         transform: translate(-60px, -15px);
     } 45% {
-        rotate: 2deg;
         opacity: 1;
         transform: translate(25px, 55px);
     } 52% {
-        rotate: -180deg;
         opacity: 0;
         transform: translate(-45px, -50px);
     } 60% {
-        rotate: 5deg;
         opacity: 0.6;
         transform: translate(40px, 30px);
     } 67% {
-        rotate: 2deg;
         opacity: 1;
         transform: translate(-30px, -25px);
     } 75% {
-        rotate: 4deg;
         opacity: 1;
         transform: translate(55px, 20px);
     } 82% {
-        rotate: 90deg;
         opacity: 0.2;
         transform: translate(-15px, -60px);
     } 90% {
-        rotate: 2deg;
         opacity: 0.8;
         transform: translate(45px, 40px);
     } 95% {
-        rotate: 4deg;
         opacity: 0;
         transform: translate(-50px, 15px);
     } 100% {
-        rotate: 0deg;
         opacity: 1;
         transform: translate(0px, 0px);
     }
