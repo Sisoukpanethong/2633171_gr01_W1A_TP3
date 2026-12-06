@@ -109,12 +109,11 @@ a {
     margin: 0 auto;
     margin-top: 150px;
     color: #05fd05;
-    animation: glitch-effect 0.1s delay 200ms infinite ;  /* Applique l'animation d'effet de glitch au survol */
-    animation-delay: 200ms;  /* Délai avant le début de l'animation */
 }
 
 .text-glitch:hover {
-
+    animation: glitch-effect 0.1s delay 200ms infinite ;  /* Applique l'animation d'effet de glitch au survol */
+    animation-delay: 200ms;  /* Délai avant le début de l'animation */
 }
 
 .container-text-general {
