@@ -120,7 +120,7 @@ a {
     align-self: center;
     justify-self: center;
     text-align: center;
-    padding: 20px;   
+    padding: 20px;
 }
 
 .container-text-general-milieu {
@@ -159,10 +159,38 @@ a {
     gap: 200px;
 }
 
+.audio-box {
+    justify-self: center;
+    margin-top: 20px;
+}
+
+.audio-btn {
+    background-color: #111111;
+    color: #e5e5e5;
+    border: 1px solid #444444;
+    padding: 12px 24px;
+    font-family: monospace;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.audio-btn:hover {
+    background-color: #1e1e1e;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.audio-btn.is-playing {
+    border-color: #ff3b3b;
+    color: #ff3b3b;
+}
+
 .text-general {
     font-size: 40px;
     color: #00b300;
-        text-shadow: 2px 2px 2px black, -2px -2px 2px black;
+    text-shadow: 2px 2px 2px black, -2px -2px 2px black;
 }
 
 h1 {

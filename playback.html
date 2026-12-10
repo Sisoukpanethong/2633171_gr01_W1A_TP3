@@ -29,9 +29,38 @@
     <!-- début du site global -->
     <div class="site-global">
 
-        
+        <div class="audio-box">
+            <button type="button" id="audio-btn" class="audio-btn">Play Audio</button>
+            <audio id="bg-audio" src="WAV/audio.wav" preload="metadata"></audio>
+        </div>
+
     </div>
     <!-- fin du site global -->
+
+    <!-- Début du script -->
+    <script>
+        const btn = document.getElementById("audio-btn");
+        const audio = document.getElementById("bg-audio");
+
+        btn.addEventListener("click", () => {
+            if (audio.paused) {
+                audio.play();
+                btn.textContent = "Pause Audio";
+                btn.classList.add("is-playing");
+            } else {
+                audio.pause();
+                btn.textContent = "Play Audio";
+                btn.classList.remove("is-playing");
+            }
+        });
+
+        audio.addEventListener("ended", () => {
+            btn.textContent = "Play Audio";
+            btn.classList.remove("is-playing");
+        });
+
+    </script>
+    <!-- Fin du script -->
 
 
 </body>
